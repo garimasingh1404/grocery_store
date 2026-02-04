@@ -1,0 +1,2 @@
+Checking connection to: postgresql+asyncpg://garima:12345@localhost:5432/grocery_db
+Connection successful!
